@@ -27,4 +27,6 @@ and then download source code and build it for any platform you are using
 [App Source Code](https://github.com/salim97/My-Digital-Servo-Motor/tree/master/QT_Application/Src)
 
 
-See also: https://easyeda.com/unix-dz/My-Digital-Servo-Motor
+See also: https://easyeda.com/benabadji.mohammed.salim/My-Digital-Servo-Motor
+
+
