@@ -20,7 +20,7 @@ in this project i'm using MG996R servo motor
 
 ![](https://github.com/salim97/My-Digital-Servo-Motor/blob/master/ESP8266%20MG%20996R/Schematic_My-Digital-Servo-Motor_Sheet-1_20180619215702.png)
 
-See also: https://easyeda.com/benabadji.mohammed.salim/My-Gas-Detector
+See also: https://easyeda.com/benabadji.mohammed.salim/My-Digital-Servo-Motor
 
 
 # Software Setup
